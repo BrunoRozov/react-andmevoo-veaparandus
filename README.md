@@ -39,7 +39,12 @@ Uuri kõigepealt rakenduse failistruktuuri ja komponentide omavahelisi seoseid. 
 - Uuri, kus asub FavoritesProvider ning millised komponendid kasutavad FavoritesContext'i.
 - Paranda Provider'i paigutus või konteksti kasutamine nii, et kõik vajalikud komponendid kasutaksid sama konteksti väärtust.
 
-### 4. Kontroll ja selgitus
+### 4. Rakenduse struktuur
+
+- Uuri üle rakenduse failide ning komponentide struktuur.
+- Rakenda kõik parandused/muudatused, mida teeksid.
+
+### 5. Kontroll ja selgitus
 
 Testi vähemalt järgmisi olukordi:
 1. Otsi kursust nime osa järgi.
@@ -49,7 +54,7 @@ Testi vähemalt järgmisi olukordi:
 5. Ava ainult lemmikkursuste vaade.
 6. Kontrolli, kas päises kuvatav lemmikute arv muutub õigesti.
 
-Esita parandatud projekt ning lühike selgitus iga leitud vea kohta:
+Esita parandatud projekt, kus README.md failis asub põhjalik selgitus iga leitud vea kohta:
 - millises failis viga asus;
 - milles probleem seisnes;
 - miks see põhjustas vale tulemuse;
