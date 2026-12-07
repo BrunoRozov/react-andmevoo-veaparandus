@@ -1,6 +1,6 @@
 # Reacti andmevoo veaparandus
 
-Väike Reacti + Vite'i kursuste kataloog. Rakendus sisaldab tahtlikult mitut andmete edastamise ja oleku haldamise viga. Eesmärk on vead üles leida, põhjendada ja parandada. Ära kirjuta rakendust nullist ümber.
+Väike Reacti + Vite'i kursuste kataloog. Rakendus sisaldab tahtlikult mitut andmete edastamise ja oleku haldamise viga.
 
 ## Käivitamine
 
@@ -17,27 +17,21 @@ Ava terminalis kuvatud kohalik aadress.
 
 Uuri kõigepealt rakenduse failistruktuuri ja komponentide omavahelisi seoseid. Seejärel leia ja paranda vead.
 
-### 1. Props
+### 1. Kursusekaart
 
 - Kursusekaart peab kuvama kursuse nimetuse, kategooria, kestuse ja taseme.
-- Uuri, milliseid props'e CourseList edastab ja milliseid CourseCard vastu võtab.
 - Leia, miks osa kursuse andmeid ei ilmu õigesti.
-- Paranda andmete edastamine nii, et kõik kursusekaardid kuvaksid õiged andmed.
 
-### 2. useState
+### 2. Filtreerimine
 
 - Otsinguväli peab filtreerima kursusi nime järgi.
 - Kategooria valimine peab filtreerima kursusi kategooria järgi.
 - Otsing ja kategooriafilter peavad töötama samaaegselt.
-- Nupp „Ainult lemmikud” peab kuvama ainult lemmikuks märgitud kursusi.
-- Uuri, millised olekud on loodud ja millised kasutajategevused neid muudavad.
 
-### 3. useContext
+### 3. Lemmikud
 
 - Päises kuvatav lemmikute arv peab vastama kursusekaartidel valitud lemmikutele.
 - Kursusekaardil lemmikuks märkimine ja eemaldamine peab muutma sama ühist lemmikute nimekirja.
-- Uuri, kus asub FavoritesProvider ning millised komponendid kasutavad FavoritesContext'i.
-- Paranda Provider'i paigutus või konteksti kasutamine nii, et kõik vajalikud komponendid kasutaksid sama konteksti väärtust.
 
 ### 4. Rakenduse struktuur
 
