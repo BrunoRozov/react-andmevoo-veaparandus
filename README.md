@@ -57,3 +57,23 @@ Esita parandatud projekt, kus README.md failis asub põhjalik selgitus iga leitu
 Ole valmis näitama koodis props'ide liikumist, oleku loomist ja muutmist ning Context'i Provider'i ja kasutamist.
 
 Rakendus on meelega vigane. Kõik vead ei pruugi olla ühes failis ning mõned vead mõjutavad teineteist. Kontrolli rakendust pärast iga parandust uuesti.
+
+
+
+### 6. Vigade selgitus
+
+1. Kursusekaart
+
+- CourseList-is olid valed väärtused. ehk pidi asendama õigete väärtustega: name ,category, length ja level.
+
+2. Filtreerimine
+
+- onChange functsioonis ei oldud defineeritud "setSearch". Selle asemel oli "setCategory". Selle pidi ära vahetama.
+
+3. Lemmik
+
+- <FavoritesProvider><Header /></FavoritesProvider>: Ei olnud returniga ühendatud. Nii et, ma toppisin favori esimeseks ja tegin kindalk, et see lõppeb ka.
+
+4. Rakenduse struktuur
+
+-  CourseList.jsx-is valed props id ning App.jsx-is otsingu, lemmikute ühise oleku ja lemmikfiltri vead. 
